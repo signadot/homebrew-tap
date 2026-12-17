@@ -5,20 +5,20 @@
 class SignadotCli < Formula
   desc "Command-line interface for Signadot"
   homepage "https://signadot.com"
-  version "1.9.1"
+  version "1.10.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/signadot/cli/releases/download/v1.9.1/signadot-cli_mcp_darwin_amd64.tar.gz"
-      sha256 "193a9d846c0197f141609e9fe907b46a142d7e23ff707d15cc284b81e6313305"
+      url "https://github.com/signadot/cli/releases/download/v1.10.0/signadot-cli_mcp_darwin_amd64.tar.gz"
+      sha256 "1146158946927d78bdaf65fa57290f3166dc21e645a95613ca27f8877817b046"
 
       define_method(:install) do
         bin.install "signadot"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/signadot/cli/releases/download/v1.9.1/signadot-cli_mcp_darwin_arm64.tar.gz"
-      sha256 "53db713084bec5d797d340bab7f848db0e4f0c0931c1ee805530e19b0992c5be"
+      url "https://github.com/signadot/cli/releases/download/v1.10.0/signadot-cli_mcp_darwin_arm64.tar.gz"
+      sha256 "e23661eccb9598e56c4033bc23cc91e5dab90f0631887779d70dde64e323259b"
 
       define_method(:install) do
         bin.install "signadot"
@@ -28,15 +28,15 @@ class SignadotCli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/signadot/cli/releases/download/v1.9.1/signadot-cli_mcp_linux_amd64.tar.gz"
-      sha256 "af58a7c9c2c2e2fb7915c54fa9f75697ac55d4cab329ba9d7438186f9e608a76"
+      url "https://github.com/signadot/cli/releases/download/v1.10.0/signadot-cli_mcp_linux_amd64.tar.gz"
+      sha256 "07857b41b0e3f363fe5bcab61f23105bdf32156cc802d6072ef51bbb902d7e23"
       define_method(:install) do
         bin.install "signadot"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/signadot/cli/releases/download/v1.9.1/signadot-cli_mcp_linux_arm64.tar.gz"
-      sha256 "39ab7469f114726c8ffab730d05886c3945d1f5a6be52de541f52f5e3162f3ef"
+      url "https://github.com/signadot/cli/releases/download/v1.10.0/signadot-cli_mcp_linux_arm64.tar.gz"
+      sha256 "8a733f5344637b7c384f0b29897ad05b8d0aa23e181116dfa28242603129ff73"
       define_method(:install) do
         bin.install "signadot"
       end
